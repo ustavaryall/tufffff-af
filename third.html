@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Practical</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h1 {
+            color: blue;
+            text-align: center;
+        }
+
+        p {
+            color: green;
+            font-size: 18px;
+        }
+
+        .box {
+            width: 200px;
+            height: 100px;
+            padding: 20px;
+            border: 5px solid black;
+            margin: 30px;
+            background-color: lightblue;
+        }
+
+        #title {
+            background-color: yellow;
+        }
+
+        .position {
+            position: relative;
+            left: 30px;
+            top: 20px;
+            background-color: lightgreen;
+            width: 200px;
+            padding: 10px;
+        }
+
+        body {
+            background-color: lightgray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Inline CSS -->
+    <h1 style="color:red;">
+        Welcome to CSS
+    </h1>
+
+    <!-- Internal CSS -->
+    <p>This is an example of internal CSS.</p>
+
+    <!-- CSS Selectors -->
+    <h2 id="title">ID Selector</h2>
+
+    <p class="box">
+        Class Selector and Box Model
+    </p>
+
+    <!-- Background and Border -->
+    <h2 style="
+        background-color:yellow;
+        border:2px solid black;
+        padding:10px;
+        margin:20px;">
+        Background and Border
+    </h2>
+
+    <!-- Positioning -->
+    <div class="position">
+        CSS Positioning
+    </div>
+
+</body>
+</html>
